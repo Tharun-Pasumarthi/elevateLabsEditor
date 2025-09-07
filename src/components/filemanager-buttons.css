@@ -1,0 +1,15 @@
+.fm-btn {
+  transition: background 0.2s, color 0.2s;
+}
+.fm-btn-add:hover {
+  background: #0078d7 !important;
+  color: #fff !important;
+}
+.fm-btn-upload:hover {
+  background: #00bfae !important;
+  color: #fff !important;
+}
+.fm-btn-delete:hover {
+  background: #ff4d4f !important;
+  color: #fff !important;
+}
